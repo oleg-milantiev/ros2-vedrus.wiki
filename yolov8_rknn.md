@@ -2,7 +2,7 @@
 
 Take a look at my site for article "[YOLOv8 с нейроускорителем (NPU) в чипе RK3588 микрокомпа Orange Pi 3B](https://oleg.milantiev.com/2024/02/25/yolov8-npu-rk3588-orange-pi-3b/)". Sorry, only at Russian for now. Use chrome or google translator.
 
-'''
+```
 parameters=[
     {'classes': ("alex", "bars", "dad", "fish", "ivan", "marta", "max", "mom", "oleg", "poly", "turtle", "yury")},
     {'model': '/opt/ros/iron/family.rknn'},
@@ -11,11 +11,11 @@ parameters=[
     {'camera_raw_topics': ('/image_raw', '/color/image_raw')},
     {'inference_topic': '/yolov8/inference'},
 ]
-'''
+```
 
 Here is output topic messages example:
 
-'''
+```
 header:
   stamp:
     sec: 1708979139
@@ -41,4 +41,4 @@ yolov8_inference:
   left: 560
   bottom: 643
   right: 639
-'''
+```
